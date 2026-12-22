@@ -1,0 +1,6 @@
+ranking.txt
+ranking.tmp
+.venv/
+.idea/
+__pycache__/
+*.zip
